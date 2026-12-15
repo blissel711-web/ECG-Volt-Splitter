@@ -1,1 +1,8 @@
-https://raw.githubusercontent.com/BlissElHope/ecg-bill-splitter/main/version.json
+{
+  "appName": "ECG Bill Splitter",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "updateUrl": "PASTE_YOUR_APK_DOWNLOAD_LINK_HERE",
+  "mandatory": false,
+  "releaseNotes": "Initial release of ECG Bill Splitter."
+}
